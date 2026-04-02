@@ -1,0 +1,36 @@
+{
+  "name": "interchain-token-factory",
+  "version": "1.0.0",
+  "description": "Deploy safety-first ERC-20 tokens across 9+ chains via Axelar ITS on XRPL EVM",
+  "type": "module",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:testnet": "npx hardhat run scripts/deploy.cjs --network xrplEvmTestnet",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.cjs --network xrplEvmMainnet",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install"
+  },
+  "keywords": [
+    "xrpl",
+    "axelar",
+    "interchain",
+    "token",
+    "erc20",
+    "cross-chain",
+    "solidity",
+    "defi",
+    "stellar",
+    "solana"
+  ],
+  "author": "Derek",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0"
+  }
+}
